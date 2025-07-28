@@ -71,6 +71,6 @@ Tier 4 | Legendary Foes | Final-tier enemies with epic rewards | 2 Bosses
 <li><strong>📝 Documentation</strong>: Community Contributors</li>
 </ul>
 <hr>
-<p><strong>Ready to begin your epic boss adventure?</strong> Start with the <strong><a href="#">Installation Guide</a></strong> or jump straight to the <strong><a href="#">Boss Guide</a></strong> to learn about all available bosses!</p></body></html><!--EndFragment-->
+<p><strong>Ready to begin your epic boss adventure?</strong> Start with the <strong><a href="https://github.com/TwistyLime/BossLand/wiki/Installation-Guide">Installation Guide</a></strong> or jump straight to the <strong><a href="#">Boss Guide</a></strong> to learn about all available bosses!</p></body></html><!--EndFragment-->
 </body>
 </html>
